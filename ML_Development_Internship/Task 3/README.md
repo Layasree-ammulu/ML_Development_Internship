@@ -33,7 +33,7 @@ Images are resized to **128 × 128 pixels** and normalized before being passed t
 
 **Dataset Source:** Kaggle
 
-**Kaggle Dataset Link:** [Add your original Kaggle dataset link here]
+**Kaggle Dataset Link:** https://www.kaggle.com/competitions/dogs-vs-cats/data
 
 Download the dataset from Kaggle and arrange the image files in a folder named `train`, as expected by the training program.
 
@@ -99,10 +99,10 @@ The trained CNN model is evaluated using:
 
 The program generates:
 
-- `accuracy_graph.png` – Training and validation accuracy.
-- `loss_graph.png` – Training and validation loss.
-- `confusion_matrix.png` – Model classification results.
-- `dog_cat_classifier.keras` – Saved trained model.
+<img width="400" height="400" alt="accuracy_graph" src="https://github.com/user-attachments/assets/b808968d-26ea-4d25-ae3d-ec71419c0092" />
+<img width="400" height="400" alt="confusion_matrix" src="https://github.com/user-attachments/assets/4cec7bca-b187-4e38-829f-15a5bd1e6ca0" />
+<img width="400" height="400" alt="loss_graph" src="https://github.com/user-attachments/assets/c5dbdcf2-bd49-4106-b879-ddc9d7de6995" />
+
 
 ## 9. Project Structure
 
@@ -111,12 +111,7 @@ Task-3/
 │
 ├── dogs_cats.py
 ├── predict.py
-├── requirements.txt
 ├── README.md
-├── accuracy_graph.png
-├── loss_graph.png
-├── confusion_matrix.png
-└── dog_cat_classifier.keras
 ```
 
 The `train/` image dataset folder is downloaded separately from Kaggle and is not uploaded to GitHub.
