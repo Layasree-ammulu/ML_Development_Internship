@@ -16,7 +16,7 @@ The project uses the **LeapGestRecog dataset**, which contains images of differe
 
 **Dataset Source:** Kaggle
 
-**Kaggle Dataset Link:** [Add your original Kaggle dataset link here]
+**Kaggle Dataset Link:** https://www.kaggle.com/datasets/gti-upm/leapgestrecog
 
 Download the dataset and extract it into a folder named `leapGestRecog` inside the Task-4 directory.
 
@@ -67,10 +67,10 @@ The CNN model is evaluated using:
 
 The project generates:
 
-- `accuracy.png` – Accuracy graph.
-- `loss.png` – Loss graph.
-- `confusion_matrix.png` – Confusion matrix.
-- `hand_gesture_model.keras` – Saved trained model.
+<img width="400" height="400" alt="accuracy" src="https://github.com/user-attachments/assets/73087bb6-2546-467d-9a97-0c435410d6c5" />
+<img width="400" height="400" alt="confusion_matrix" src="https://github.com/user-attachments/assets/71c5f1be-206d-4d72-8c50-03ed06ea5b6a" />
+<img width="400" height="400" alt="loss" src="https://github.com/user-attachments/assets/65cef8ce-1eab-47f9-a2f5-338b953cd9bb" />
+
 
 ## 9. Project Structure
 
