@@ -34,7 +34,7 @@ The main features used for clustering are:
 
 **Dataset Source:** Kaggle
 
-**Kaggle Dataset Link:** [Add your original Kaggle dataset link here]
+**Kaggle Dataset Link:** https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python
 
 **Dataset File Required:** `Mall_Customers.csv`
 
@@ -102,10 +102,8 @@ It also displays the number of customers present in each cluster.
 
 The project generates:
 
-- `elbow_method.png` – Inertia values for different cluster counts.
-- `customer_segments.png` – Customer clusters and their centers.
-- `customer_segments.csv` – Dataset with assigned cluster labels.
-- `output.txt` – Program output.
+<img width="400" height="400" alt="customer_segments" src="https://github.com/user-attachments/assets/72c667c3-fa7c-464b-ad17-cc7c487d836b" />
+<img width="400" height="400" alt="elbow_method" src="https://github.com/user-attachments/assets/90eac642-2b70-44a5-a998-2290dc250575" />
 
 ## 11. Project Structure
 
@@ -113,12 +111,7 @@ The project generates:
 Task-2/
 │
 ├── customer_segmentation.py
-├── requirements.txt
 ├── README.md
-├── elbow_method.png
-├── customer_segments.png
-├── customer_segments.csv
-└── output.txt
 ```
 
 The original `Mall_Customers.csv` dataset is downloaded separately from Kaggle and is not uploaded to GitHub.
