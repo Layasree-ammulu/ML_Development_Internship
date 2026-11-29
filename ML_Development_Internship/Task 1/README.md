@@ -22,7 +22,7 @@ The project uses a housing dataset containing information about residential prop
 
 **Dataset Source:** Kaggle
 
-**Kaggle Dataset Link:** [Add your original Kaggle dataset link here]
+**Kaggle Dataset Link:** https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data
 
 **Dataset File Required:** `train.csv`
 
@@ -73,12 +73,10 @@ These metrics help measure the difference between actual and predicted house pri
 
 The program generates:
 
-- `square_footage_vs_price.png`
-- `bedrooms_vs_price.png`
-- `bathrooms_vs_price.png`
-- `actual_vs_predicted.png`
-- `house_price_predictions.csv`
-- `output.txt`
+<img width="400" height="400" alt="square_footage_vs_price" src="https://github.com/user-attachments/assets/726834a9-fdcf-4bbd-bb81-379afd27668d" />
+<img width="400" height="400" alt="bedrooms_vs_price" src="https://github.com/user-attachments/assets/b0b7b27c-1446-4a92-9b2a-b42aceb49541" />
+<img width="400" height="400" alt="bathrooms_vs_price" src="https://github.com/user-attachments/assets/2fe12d03-2f90-4bc9-8450-5b75c36e1f0d" />
+<img width="400" height="400" alt="actual_vs_predicted" src="https://github.com/user-attachments/assets/f107eda7-410b-4f73-86af-8926d8b2bbb7" />
 
 These outputs help understand the relationship between house features and prices and compare actual prices with predicted prices.
 
@@ -90,12 +88,7 @@ Task-1/
 ├── house_prediction.py
 ├── requirements.txt
 ├── README.md
-├── actual_vs_predicted.png
-├── square_footage_vs_price.png
-├── bedrooms_vs_price.png
-├── bathrooms_vs_price.png
-├── house_price_predictions.csv
-└── output.txt
+├── train.csv
 ```
 
 The original training dataset `train.csv` is downloaded separately from Kaggle and is not uploaded to GitHub.
